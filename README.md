@@ -2,7 +2,7 @@
 
 <!--
 **0Amiya0/0Amiya0** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
+"Some strangers walk into your life, carrying just a hint of recognition but mostly utter alienness, to define what it truly means to cross paths."
 Here are some ideas to get you started:
 
 - 🔭 I’m currently working on ...
